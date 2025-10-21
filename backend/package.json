@@ -1,21 +1,27 @@
 {
   "name": "four-vision-backend",
-  "version": "1.0.0",
-  "description": "Backend API для анализа токенов BSC",
+  "version": "2.0.0",
   "type": "module",
+  "description": "Four Vision Token Analysis API with Buy Score",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "nodemon server.js",
+    "test": "echo \"No tests yet\" && exit 0"
   },
-  "keywords": ["bsc", "token", "analysis"],
-  "author": "",
-  "license": "Apache-2.0",
   "dependencies": {
-    "express": "^4.18.2",
+    "axios": "^1.6.2",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
-    "axios": "^1.6.0",
-    "ethers": "^6.9.0"
+    "ethers": "^6.9.0",
+    "express": "^4.18.2",
+    "node-cache": "^5.1.2",
+    "openai": "^6.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }

@@ -9,7 +9,7 @@ const api = axios.create({
 });
 
 export async function analyzeToken(address, websiteUrl = '') {
-  const response = await api.post(`/tokens/${address}`, { websiteUrl });
+  const response = await api.post('/tokens/analyze', { address, websiteUrl });
   return response.data;
 }
 
